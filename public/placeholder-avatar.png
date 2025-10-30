@@ -1,0 +1,13 @@
+// Quick fix in your Avatar component
+const Avatar = ({ src, alt, ...props }) => {
+  return (
+    <img 
+      src={src || '/default-avatar.png'} 
+      alt={alt}
+      onError={(e) => {
+        e.target.src = '/default-avatar.png';
+      }}
+      {...props}
+    />
+  );
+};

@@ -1,0 +1,40 @@
+##################################################
+# DEPENDENCIES
+##################################################
+node_modules/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+##################################################
+# BUILD OUTPUTS
+##################################################
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+##################################################
+# ENVIRONMENT FILES
+##################################################
+# Ignore all actual env files
+.env
+.env.*
+backend/.env
+backend/.env.*
+
+# Allow example templates
+!*.example
+!backend/.env.example
+
+##################################################
+# VERCEL / DEPLOYMENT
+##################################################
+.vercel
+
+##################################################
+# SYSTEM FILES
+##################################################
+.DS_Store
